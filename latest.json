@@ -1,1 +1,1 @@
-{"version": "2.6", "build": 19, "date": "01.01.2027", "note": {"ru": "быстрее меню", "he": "תפריטים מהירים יותר", "en": "faster menus"}, "shell": 17, "file": "ui-19.zip", "sha256": "8e435a56a12e12f2632704e3d5cc0795003ed934ca589cdd61d1336806956e68"}
+{"version": "2.7", "build": 20, "date": "01.01.2027", "note": {"ru": "технические данные в «О приложении»", "he": "מידע טכני במסך אודות", "en": "technical details in About"}, "shell": 17, "file": "ui-20.zip", "sha256": "b040e13b2077fcf6d49f8a93b9be390a1ab6e943e848fa7e41e9a64608c7b2a5"}
