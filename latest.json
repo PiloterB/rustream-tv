@@ -1,1 +1,1 @@
-{"version": "2.5", "build": 18, "date": "01.01.2027", "note": {"ru": "сообщение после обновления", "he": "הודעה אחרי כל עדכון", "en": "a message after each update"}, "shell": 17, "file": "ui-18.zip", "sha256": "746988ecf8e6c6fda4c5e9e4a52ae97f0528409bdac1b474105c833fd77c5d25"}
+{"version": "2.6", "build": 19, "date": "01.01.2027", "note": {"ru": "быстрее меню", "he": "תפריטים מהירים יותר", "en": "faster menus"}, "shell": 17, "file": "ui-19.zip", "sha256": "8e435a56a12e12f2632704e3d5cc0795003ed934ca589cdd61d1336806956e68"}
